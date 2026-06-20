@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Tactical Shooter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div id="hud-hp">
+        <span class="hud-label">HP</span>
+        <div id="hp-bar"><div id="hp-fill"></div></div>
+        <span id="hp-val">100</span>
+      </div>
+      <div id="hud-ammo">
+        <span class="hud-label">AMMO</span>
+        <span id="ammo">30 / 30</span>
+      </div>
+      <div id="hud-reload">
+        <div id="reload-track"><div id="reload-fill"></div></div>
+        <span>RELOADING</span>
+      </div>
+    </div>
+
+    <div id="controls-hint">WASD Move &nbsp;·&nbsp; Mouse Aim &nbsp;·&nbsp; LMB Shoot &nbsp;·&nbsp; R Reload</div>
+
+    <!-- Round end overlay -->
+    <div id="overlay">
+      <div id="overlay-msg"></div>
+      <button id="restart-btn">PLAY AGAIN</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
